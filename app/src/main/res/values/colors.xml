@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#0F1F1A</color>
+    <color name="card_background">#1F3A33</color>
+    <color name="button_default">#2A4B40</color>
+
+    <color name="primary_green">#4CAF50</color>
+    <color name="accent_green_light">#66BB6A</color>
+
+    <color name="warning_yellow">#FFC107</color>
+    <color name="danger_red">#EF5350</color>
+    <color name="info_blue">#42A5F5</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="text_hint">#78909C</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <!-- Warna lain di proyek Anda -->
+
+    <!-- Warna untuk Grafik -->
+    <color name="chart_text_color">#B0BEC5</color>
+    <color name="chart_grid_color">#37474F</color>
+    <color name="chart_legend_color">#FFFFFF</color>
+    <color name="chart_default_line_color">#4CAF50</color>
+</resources>

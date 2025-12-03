@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Broilink</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_monitoring">Monitoring</string>
+    <string name="nav_analysis">Diagram Analisis</string>
+    <string name="nav_profile">Profil</string>
+
+    <string name="dashboard_title">Dashboard Owner</string>
+    <string name="dashboard_subtitle">Pantau kondisi semua kandang dan aktivitas peternakan Anda.</string>
+    <string name="add_request">+ Pengajuan Permintaan</string>
+    <string name="cage_condition">Kondisi Kandang</string>
+    <string name="recent_reports">Laporan Terbaru</string>
+    <string name="farm_activities">Aktivitas Peternakan</string>
+
+    <string name="monitoring_title">Monitoring</string>
+    <string name="current_temperature">Suhu Aktual</string>
+    <string name="current_humidity">Kelembapan Aktual</string>
+    <string name="ammonia_level">Kadar Amonia</string>
+    <string name="cage_status">Status Kandang</string>
+    <string name="sensor_data_chart">Grafik Data Sensor Kandang A</string>
+
+    <string name="analysis_title">Analisis Laporan Kandang A</string>
+    <string name="export_excel">📊 Export ke Excel</string>
+
+    <string-array name="report_types">
+        <item>Mortalitas</item>
+        <item>Pakan</item>
+        <item>Minum</item>
+        <item>Bobot</item>
+    </string-array>
+
+    <string-array name="data_options">
+        <item>Suhu Aktual</item>
+        <item>Kelembapan Aktual</item>
+        <item>Kadar Amonia</item>
+    </string-array>
+
+    <string-array name="time_range_options">
+        <item>1 Hari Terakhir</item>
+        <item>1 Minggu Terakhir</item>
+        <item>1 Bulan Terakhir</item>
+        <item>6 Bulan Terakhir</item>
+    </string-array>
+</resources>
